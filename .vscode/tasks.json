@@ -1,0 +1,43 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "npm",
+            "script": "dev",
+            "group": "build",
+            "presentation": {
+                "panel": "shared"
+            },
+            "isBackground": true,
+            "problemMatcher": []
+        },
+        {
+            "type": "npm",
+            "script": "build",
+            "group": "build",
+            "presentation": {
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "type": "npm",
+            "script": "start",
+            "group": "build",
+            "presentation": {
+                "panel": "shared"
+            },
+            "isBackground": true,
+            "problemMatcher": []
+        },
+        {
+            "type": "npm",
+            "script": "lint",
+            "group": "test",
+            "presentation": {
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
